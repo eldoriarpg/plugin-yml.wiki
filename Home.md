@@ -20,7 +20,7 @@ Some values are automatically pulled from your gradle project. Specific settings
 
 # Setup
 
-For setup instructions select your platform
+For further setup instructions select your platform
 
 - [Bukkit/Spigot/Paper Plugins](bukkit)
 - [Paper Plugins](paper)
