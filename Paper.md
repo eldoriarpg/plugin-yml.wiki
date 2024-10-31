@@ -1,6 +1,8 @@
 If your plugin is supposed to run on only on paper servers from 1.19 or newer this is the plugin to use. It will generate a paper-plugin.yml.
 Please consult the paper [plugin wiki](https://docs.papermc.io/paper/dev/getting-started/paper-plugins) first.
 
+To load your dependencies with paper, additional steps are required. Please have a look at the [plugin library json page](Plugin-Libraries-JSON)
+
 # Kotlin
 
 ```kotlin
