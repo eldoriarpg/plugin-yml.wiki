@@ -88,7 +88,7 @@ public class PluginLibrariesLoader implements PluginLoader {
 # Nukkit
 (No example code available yet)
 
-### Bukkit/Bungee
+# Bukkit/Bungee
 `generateLibrariesJson` is also supported on Bukkit/Bungee (to generate `bukkit-libraries.json`/`bungee-libraries.json`).
 However, since these two allow specifying libraries directly inside the `plugin.yml` the option is generally not needed
 there.
