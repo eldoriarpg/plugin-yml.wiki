@@ -4,7 +4,7 @@ Welcome to the plugin-yml wiki!
 
 For setup instructions select your platform
 
-- [Bukkit/Spigot/Paper Plugins](/bukkit)
+- [Bukkit/Spigot/Paper Plugins](bukkit)
 - [Paper Plugins](paper)
 - [Nukkit Plugins](nukkit)
-- [BungeeCord Plugins](/bungeecord)
+- [BungeeCord Plugins](bungeecord)
