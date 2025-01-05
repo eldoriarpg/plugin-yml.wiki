@@ -5,7 +5,7 @@ If your plugin is supposed to run on bukkit, spigot and/or paper servers this is
 ```kotlin
 plugins {
     java // or `kotlin("jvm") version "..."`
-    id("net.minecrell.plugin-yml.bukkit") version "0.6.0"
+    id("de.eldoria.plugin-yml.bukkit") version "0.6.0"
 }
 
 dependencies {
