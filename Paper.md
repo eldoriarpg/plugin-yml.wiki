@@ -11,7 +11,7 @@ import net.minecrell.pluginyml.paper.PaperPluginDescription
 
 plugins {
     java // or `kotlin("jvm") version "..."`
-    id("net.minecrell.plugin-yml.paper") version "0.6.0"
+    id("net.minecrell.plugin-yml.paper") version "0.7.0"
 }
 
 repositories {
@@ -122,7 +122,7 @@ paper {
 ```groovy
 plugins {
     id 'java'
-    id 'net.minecrell.plugin-yml.paper' version '0.6.0'
+    id 'net.minecrell.plugin-yml.paper' version '0.7.0'
 }
 
 repositories {
