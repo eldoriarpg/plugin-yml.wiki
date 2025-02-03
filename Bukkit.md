@@ -5,7 +5,7 @@ If your plugin is supposed to run on bukkit, spigot and/or paper servers this is
 ```kotlin
 plugins {
     java // or `kotlin("jvm") version "..."`
-    id("de.eldoria.plugin-yml.bukkit") version "0.6.0"
+    id("de.eldoria.plugin-yml.bukkit") version "0.7.0"
 }
 
 dependencies {
@@ -72,7 +72,7 @@ bukkit {
 
 ```groovy
 plugins {
-    id 'net.minecrell.plugin-yml.bukkit' version '0.6.0'
+    id 'net.minecrell.plugin-yml.bukkit' version '0.7.0'
 }
 
 dependencies {
