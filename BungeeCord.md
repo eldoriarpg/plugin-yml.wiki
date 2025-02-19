@@ -5,7 +5,7 @@ If your plugin is supposed to run on BungeeCord servers this is the plugin to us
 ```kotlin
 plugins {
     java // or `kotlin("jvm") version "..."`
-    id("de.eldoria.plugin-yml.bungee") version "0.7.0"
+    id("de.eldoria.plugin-yml.bungee") version "0.7.1"
 }
 
 dependencies {
