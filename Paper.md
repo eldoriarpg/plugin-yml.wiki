@@ -11,7 +11,7 @@ import net.minecrell.pluginyml.paper.PaperPluginDescription
 
 plugins {
     java // or `kotlin("jvm") version "..."`
-    id("net.minecrell.plugin-yml.paper") version "0.7.0"
+    id("de.eldoria.plugin-yml.paper") version "0.7.0"
 }
 
 repositories {
