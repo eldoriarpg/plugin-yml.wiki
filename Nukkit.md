@@ -5,7 +5,7 @@ If your plugin is supposed to run on nukkit servers this is the plugin to use. I
 ```kotlin
 plugins {
     java // or `kotlin("jvm") version "..."`
-    id("net.minecrell.plugin-yml.nukkit") version "0.7.0"
+    id("net.minecrell.plugin-yml.nukkit") version "0.7.1"
 }
 
 nukkit {
