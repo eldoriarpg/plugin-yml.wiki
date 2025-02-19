@@ -122,7 +122,7 @@ paper {
 ```groovy
 plugins {
     id 'java'
-    id 'net.minecrell.plugin-yml.paper' version '0.7.0'
+    id 'de.eldoria.plugin-yml.paper' version '0.7.1'
 }
 
 repositories {
