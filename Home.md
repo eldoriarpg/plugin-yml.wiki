@@ -1,1 +1,1 @@
-# Wiki has moved to [docs.eldoria.de/pluginyml/](https://docs.eldoria.de/pluginyml/)
+# Wiki has moved to [docs.eldoria.de](https://docs.eldoria.de/pluginyml/)
